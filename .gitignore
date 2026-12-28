@@ -1,0 +1,7 @@
+# Terraform state and plugins never go into git
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+__pycache__/
